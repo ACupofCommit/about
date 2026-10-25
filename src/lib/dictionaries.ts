@@ -57,6 +57,13 @@ const ko = {
       "여러 개의 유튜브 영상 링크를 붙여넣으면, 순서대로 이어서 재생되는 플레이리스트 링크 하나로 만들어 줍니다. 로그인 없이 바로 쓸 수 있습니다.",
     button: "플레이리스트 만들기",
   },
+  threadsFollowChecker: {
+    title: "스레드 맞팔 확인",
+    description:
+      "스레드에서 내가 팔로우하지만 나를 팔로우하지 않는 계정을 찾아 줍니다. 브라우저 콘솔에 붙여 넣어 쓰는 스크립트라 로그인 정보를 받지 않고, 어떤 데이터도 밖으로 보내지 않습니다.",
+    button: "맞팔 확인하기",
+    url: "https://threads-follow-checker.commit2.app/ko",
+  },
   typeless: {
     title: "Typeless - AI 음성 받아쓰기",
     description:
@@ -126,6 +133,13 @@ const en: Dictionary = {
     description:
       "Paste several YouTube video links and get a single playlist link that plays them in order. No sign-in needed.",
     button: "Make a playlist",
+  },
+  threadsFollowChecker: {
+    title: "Threads Follow Checker",
+    description:
+      "Find Threads accounts you follow that don't follow you back. It's a script you paste into your browser console, so it never asks for your login and sends no data anywhere.",
+    button: "Check follow-backs",
+    url: "https://threads-follow-checker.commit2.app/en",
   },
   typeless: {
     title: "Typeless - AI voice dictation",

@@ -222,6 +222,37 @@ export default async function PersonalBrandingPage({ params }: Props) {
               </div>
             </div>
           </div>
+
+          <div className="bg-gray-50 dark:bg-gray-800 rounded-xl p-8 shadow-sm">
+            <div className="flex flex-col md:flex-row items-center gap-8">
+              <div className="w-full md:w-1/3 flex justify-center">
+                <div className="relative w-48 h-48">
+                  <Image
+                    src="/threads-follow-checker.svg"
+                    alt="Threads Follow Checker Logo"
+                    fill
+                    className="object-contain"
+                  />
+                </div>
+              </div>
+              <div className="w-full md:w-2/3">
+                <h3 className="text-2xl font-bold mb-4">{t.threadsFollowChecker.title}</h3>
+                <p className="text-gray-700 dark:text-gray-300 mb-4">
+                  {t.threadsFollowChecker.description}
+                </p>
+                <Link
+                  href={t.threadsFollowChecker.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block w-full"
+                >
+                  <Button className="w-full bg-[#111114] hover:bg-black text-white text-lg py-6 cursor-pointer">
+                    {t.threadsFollowChecker.button}
+                  </Button>
+                </Link>
+              </div>
+            </div>
+          </div>
         </section>
 
         {/* 제휴 프로그램 섹션 */}
