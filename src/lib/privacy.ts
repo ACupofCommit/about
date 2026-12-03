@@ -43,7 +43,7 @@ export const privacy: Record<Locale, Privacy> = {
       },
       {
         title: "5. 문의",
-        items: [{ text: "개인정보 보호 책임자: 유병화 ·", link: EMAIL }],
+        items: [{ text: "개인정보 담당: 커밋한잔 ·", link: EMAIL }],
       },
     ],
     effective: "시행일: 2026년 12월 4일",
@@ -84,7 +84,7 @@ export const privacy: Record<Locale, Privacy> = {
       },
       {
         title: "5. Contact",
-        items: [{ text: "Privacy officer: 유병화 ·", link: EMAIL }],
+        items: [{ text: "Privacy contact: A Cup of Commit ·", link: EMAIL }],
       },
     ],
     effective: "Effective date: December 4, 2026",
