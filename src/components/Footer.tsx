@@ -1,4 +1,5 @@
-import { getDictionary, type Locale } from "@/lib/i18n"
+import Link from "next/link"
+import { getDictionary, localePath, type Locale } from "@/lib/i18n"
 
 export function Footer({ locale }: { locale: Locale }) {
   const t = getDictionary(locale)
@@ -11,7 +12,11 @@ export function Footer({ locale }: { locale: Locale }) {
           {t.footer.businessNumber} ·{" "}
           <a href="mailto:help@commit2.app" className="hover:underline">
             help@commit2.app
-          </a>
+          </a>{" "}
+          ·{" "}
+          <Link href={localePath(locale, "/privacy")} className="hover:underline">
+            {t.footer.privacy}
+          </Link>
         </p>
       </div>
     </footer>
