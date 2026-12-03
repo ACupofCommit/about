@@ -47,6 +47,12 @@ const ko = {
       "당신의 모든 북마크를 한 곳에서 관리하고, 팀 스페이스를 만들어 팀에서 공유하는 북마크도 관리하세요. 웹, 데스크톱(macOS·Windows·Linux), 모바일(iOS·Android) 어디서든 같은 북마크를 쓰고, 고도화된 검색으로 원하는 웹 페이지와 슬랙 채널까지 빠르게 열 수 있습니다.",
     button: "시작하기",
   },
+  oneRound: {
+    title: "1Round - 링크 하나로 바로 한 판",
+    description:
+      "친구에게 링크나 QR만 보내면 바로 함께하는 웹 보드게임입니다. 오목, 빙고, 벽 영역전 같은 게임을 설치나 회원가입 없이 즐기고, 상대가 없으면 컴퓨터와 둘 수 있습니다.",
+    button: "게임 하러 가기",
+  },
   upcoming: {
     description: "AI 동료와 함께하는 복식부기 가계부, 라이프 트래킹 앱",
     button: "Coming soon",
@@ -74,6 +80,7 @@ const ko = {
   footer: {
     copyright: "© 2026 A Cup of Commit (커밋한잔) All rights reserved.",
     businessNumber: "사업자등록번호 735-38-01340",
+    privacy: "개인정보처리방침",
   },
 }
 
@@ -124,6 +131,12 @@ const en: Dictionary = {
       "Manage all your bookmarks in one place, and create team spaces to manage bookmarks shared with your team. Use the same bookmarks everywhere — web, desktop (macOS·Windows·Linux), and mobile (iOS·Android) — and open the web pages and Slack channels you need in an instant with powerful search.",
     button: "Get started",
   },
+  oneRound: {
+    title: "1Round - Board games from a single link",
+    description:
+      "Send a friend a link or QR code and start playing in the browser. Enjoy Gomoku, bingo, territory games, and more with no install or sign-up, or play against the computer. The game is in Korean.",
+    button: "Play now",
+  },
   upcoming: {
     description: "A double-entry budgeting and life-tracking app with an AI teammate",
     button: "Coming soon",
@@ -151,6 +164,7 @@ const en: Dictionary = {
   footer: {
     copyright: "© 2026 A Cup of Commit. All rights reserved.",
     businessNumber: "Business Registration No. 735-38-01340",
+    privacy: "Privacy Policy",
   },
 }
 

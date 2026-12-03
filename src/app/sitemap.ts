@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next"
 import { localePath, SITE_URL } from "@/lib/i18n"
 
-const paths = ["/", "/raycast-discount"]
+const paths = ["/", "/raycast-discount", "/privacy"]
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return paths.flatMap((path) =>

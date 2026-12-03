@@ -176,6 +176,37 @@ export default async function PersonalBrandingPage({ params }: Props) {
           <div className="bg-gray-50 dark:bg-gray-800 rounded-xl p-8 shadow-sm">
             <div className="flex flex-col md:flex-row items-center gap-8">
               <div className="w-full md:w-1/3 flex justify-center">
+                <div className="relative w-48 h-48">
+                  <Image
+                    src="/1round-512.png"
+                    alt="1Round Logo"
+                    fill
+                    className="object-contain rounded-[2.5rem]"
+                  />
+                </div>
+              </div>
+              <div className="w-full md:w-2/3">
+                <h3 className="text-2xl font-bold mb-4">{t.oneRound.title}</h3>
+                <p className="text-gray-700 dark:text-gray-300 mb-4">
+                  {t.oneRound.description}
+                </p>
+                <Link
+                  href="https://1round.commit2.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block w-full"
+                >
+                  <Button className="w-full bg-gray-900 hover:bg-black dark:bg-white dark:hover:bg-gray-200 text-white dark:text-gray-900 text-lg py-6 cursor-pointer">
+                    {t.oneRound.button}
+                  </Button>
+                </Link>
+              </div>
+            </div>
+          </div>
+
+          <div className="bg-gray-50 dark:bg-gray-800 rounded-xl p-8 shadow-sm">
+            <div className="flex flex-col md:flex-row items-center gap-8">
+              <div className="w-full md:w-1/3 flex justify-center">
                 <div className="w-48 h-48 rounded-[2.5rem] bg-gradient-to-br from-orange-400 to-red-500 flex items-center justify-center">
                   <Flame className="w-24 h-24 text-white" />
                 </div>
