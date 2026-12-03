@@ -12,6 +12,9 @@ import { alternates, getDictionary, localePath, SITE_URL, type Locale } from "@/
 
 type Props = { params: Promise<{ locale: Locale }> }
 
+// AdSense 심사 동안 "??? / Coming soon" 카드를 숨긴다. 심사가 끝나면 true로 되돌린다.
+const SHOW_UPCOMING: boolean = false
+
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params
   const t = getDictionary(locale)
@@ -204,24 +207,26 @@ export default async function PersonalBrandingPage({ params }: Props) {
             </div>
           </div>
 
-          <div className="bg-gray-50 dark:bg-gray-800 rounded-xl p-8 shadow-sm">
-            <div className="flex flex-col md:flex-row items-center gap-8">
-              <div className="w-full md:w-1/3 flex justify-center">
-                <div className="w-48 h-48 rounded-[2.5rem] bg-gradient-to-br from-orange-400 to-red-500 flex items-center justify-center">
-                  <Flame className="w-24 h-24 text-white" />
+          {SHOW_UPCOMING && (
+            <div className="bg-gray-50 dark:bg-gray-800 rounded-xl p-8 shadow-sm">
+              <div className="flex flex-col md:flex-row items-center gap-8">
+                <div className="w-full md:w-1/3 flex justify-center">
+                  <div className="w-48 h-48 rounded-[2.5rem] bg-gradient-to-br from-orange-400 to-red-500 flex items-center justify-center">
+                    <Flame className="w-24 h-24 text-white" />
+                  </div>
+                </div>
+                <div className="w-full md:w-2/3">
+                  <h3 className="text-2xl font-bold mb-4">???</h3>
+                  <p className="text-gray-700 dark:text-gray-300 mb-4">
+                    {t.upcoming.description}
+                  </p>
+                  <Button disabled className="w-full bg-gray-400 dark:bg-gray-700 text-white text-lg py-6">
+                    {t.upcoming.button}
+                  </Button>
                 </div>
               </div>
-              <div className="w-full md:w-2/3">
-                <h3 className="text-2xl font-bold mb-4">???</h3>
-                <p className="text-gray-700 dark:text-gray-300 mb-4">
-                  {t.upcoming.description}
-                </p>
-                <Button disabled className="w-full bg-gray-400 dark:bg-gray-700 text-white text-lg py-6">
-                  {t.upcoming.button}
-                </Button>
-              </div>
             </div>
-          </div>
+          )}
 
           <div className="bg-gray-50 dark:bg-gray-800 rounded-xl p-8 shadow-sm">
             <div className="flex flex-col md:flex-row items-center gap-8">
