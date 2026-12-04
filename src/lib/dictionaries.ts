@@ -48,9 +48,9 @@ const ko = {
     button: "시작하기",
   },
   oneRound: {
-    title: "1Round - 링크 하나로 바로 한 판",
+    title: "1Round - 오목, 포커부터 서바이벌 프로에서 나온 다양한 보드 게임을 바로 한 판!",
     description:
-      "친구에게 링크나 QR만 보내면 바로 함께하는 웹 보드게임입니다. 오목, 빙고, 벽 영역전 같은 게임을 설치나 회원가입 없이 즐기고, 상대가 없으면 컴퓨터와 둘 수 있습니다.",
+      "친구에게 링크나 QR만 보내면 설치나 회원가입 없이 바로 함께할 수 있습니다. 클로드, 코덱스 같은 AI를 연결해 같이 둘 수도 있고, 상대가 없으면 컴퓨터와 둘 수 있습니다.",
     button: "게임 하러 가기",
   },
   upcoming: {
@@ -132,9 +132,9 @@ const en: Dictionary = {
     button: "Get started",
   },
   oneRound: {
-    title: "1Round - Board games from a single link",
+    title: "1Round - From Gomoku and poker to games from survival shows, jump right in!",
     description:
-      "Send a friend a link or QR code and start playing in the browser. Enjoy Gomoku, bingo, territory games, and more with no install or sign-up, or play against the computer. The game is in Korean.",
+      "Send a friend a link or QR code and start playing in the browser with no install or sign-up. You can also connect an AI like Claude or Codex and play with it, or play against the computer. The game is in Korean.",
     button: "Play now",
   },
   upcoming: {
