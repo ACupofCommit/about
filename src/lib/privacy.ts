@@ -38,7 +38,7 @@ export const privacy: Record<Locale, Privacy> = {
       {
         title: "4. 하위 서비스",
         items: [
-          { text: "1Round에서 처리하는 개인정보는 1Round의 처리방침을 따릅니다.", link: { href: "https://1round.commit2.app/privacy", label: "1Round 개인정보처리방침" } },
+          { text: "1Round에서 처리하는 개인정보는 1Round의 처리방침을 따릅니다.", link: { href: "https://1round.club/privacy", label: "1Round 개인정보처리방침" } },
         ],
       },
       {
@@ -79,7 +79,7 @@ export const privacy: Record<Locale, Privacy> = {
       {
         title: "4. Other services",
         items: [
-          { text: "Personal information handled by 1Round is covered by its own policy.", link: { href: "https://1round.commit2.app/privacy", label: "1Round Privacy Policy (Korean)" } },
+          { text: "Personal information handled by 1Round is covered by its own policy.", link: { href: "https://1round.club/privacy", label: "1Round Privacy Policy (Korean)" } },
         ],
       },
       {

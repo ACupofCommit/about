@@ -194,7 +194,7 @@ export default async function PersonalBrandingPage({ params }: Props) {
                   {t.oneRound.description}
                 </p>
                 <Link
-                  href="https://1round.commit2.app"
+                  href="https://1round.club"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="block w-full"

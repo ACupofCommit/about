@@ -1,5 +1,5 @@
 // /ads.txt — Google AdSense 게시자 인증 파일.
-// 1round.commit2.app 과 같은 환경 변수 NEXT_PUBLIC_ADSENSE_CLIENT(`ca-pub-…`)에서 게시자 ID를 읽는다.
+// 1round.club 과 같은 환경 변수 NEXT_PUBLIC_ADSENSE_CLIENT(`ca-pub-…`)에서 게시자 ID를 읽는다.
 // 빌드 시점에 정적 파일로 만들어지므로, 값을 바꾸면 다시 배포해야 반영된다.
 export const dynamic = "force-static"
 
